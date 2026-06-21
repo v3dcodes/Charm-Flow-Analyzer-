@@ -8,7 +8,7 @@ into the close and into expiry.
 
 ![stack](https://img.shields.io/badge/stack-Python%20·%20NumPy%20·%20Black--Scholes%20·%20Pandas-64ffda)
 
-![Charm Flow Analyzer heatmap](docs/charm.png)
+![Charm Flow Analyzer heatmap](charm.png)
 
 ## Stack
 
